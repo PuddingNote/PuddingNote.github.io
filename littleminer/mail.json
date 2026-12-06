@@ -14,6 +14,38 @@
       "until": "2027-01-10",
       "gems": 10000,
       "tickets": 300
+    },
+    {
+      "id": "m-20261225-01-xmas",
+      "to": "",
+      "titleKo": "메리 크리스마스!",
+      "title": "Merry Christmas!",
+      "titleJa": "メリークリスマス！",
+      "titleZh": "聖誕快樂！",
+      "bodyKo": "광산에도 눈이 내렸어요! 꼬마광부와 함께 따뜻한 크리스마스 보내세요. 작은 선물을 보내요!",
+      "body": "Snow has reached the mine! Have a cozy Christmas with your little miner. Here's a little gift!",
+      "bodyJa": "鉱山にも雪が降りました！ちびっこ鉱夫と一緒にあたたかいクリスマスを。ささやかなプレゼントを送ります！",
+      "bodyZh": "礦坑裡也下雪了！和小小礦工一起度過溫暖的聖誕節吧。送你一份小禮物！",
+      "from": "2026-12-25",
+      "until": "2026-12-31",
+      "gems": 5000,
+      "tickets": 100
+    },
+    {
+      "id": "m-20270101-01-newyear",
+      "to": "",
+      "titleKo": "새해 복 많이 받으세요!",
+      "title": "Happy New Year!",
+      "titleJa": "あけましておめでとう！",
+      "titleZh": "新年快樂！",
+      "bodyKo": "올해도 꼬마광부와 함께 지구의 중심까지 파 내려가요! 새해 선물을 보내요.",
+      "body": "Let's keep digging toward the core together this year! Here's a New Year's gift.",
+      "bodyJa": "今年もちびっこ鉱夫と一緒に地球の核まで掘っていこう！新年のプレゼントを送ります。",
+      "bodyZh": "今年也和小小礦工一起挖向地心吧！送你一份新年禮物。",
+      "from": "2027-01-01",
+      "until": "2027-01-07",
+      "gems": 5000,
+      "tickets": 100
     }
   ]
 }
