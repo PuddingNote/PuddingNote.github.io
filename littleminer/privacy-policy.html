@@ -45,7 +45,8 @@
 <p>OnePixel ("the Operator") respects your privacy while providing the mobile
 game <strong>Little Miner Story</strong> ("the Game"). The Game has no account
 system of its own, and the Operator does not run its own backend server or store
-user data on any server. Signing in to Google Play Games is optional. This
+user data on any server. Signing in to Google Play Games is optional. The Game uses Google Analytics for
+Firebase to see, in aggregate, how the Game is played (see section 5-3). This
 document explains what information is actually processed by the Game and how.</p>
 
 <h2>1. Information We Do Not Collect</h2>
@@ -106,6 +107,23 @@ information as your nickname. A basic filter blocks offensive words and names th
 <p><strong>5-2. Purchases (Google Play Billing)</strong></p>
 <p>When you buy an in-app product, the transaction is processed by Google Play. Google handles your payment
 details and purchase history. The Game only receives the order number and the product, to grant the item.</p>
+<p><strong>5-3. Usage Analytics (Google Analytics for Firebase)</strong></p>
+<p>To find where players get stuck and to balance the Game, the released app sends usage statistics to Google
+Analytics for Firebase. The Operator only sees them as totals and charts (for example, "how many players reached
+500 m").</p>
+<table>
+  <tr><th>Data collected</th><th>Purpose</th></tr>
+  <tr><td>App instance ID (a random ID made by Firebase for this installation; it changes when you reinstall)</td><td>Counting players and sessions, retention</td></tr>
+  <tr><td>Game events: depth reached (every 10 m), boss results, upgrades, mine moves, tool draws, dungeon results,
+    ranking record checks, offline reward claims, rewarded ad button use</td><td>Finding where players get stuck, balancing</td></tr>
+  <tr><td>Automatically collected: first open, sessions and play time, app updates, in-app purchases (product and price),
+    app version</td><td>Retention and service improvement</td></tr>
+  <tr><td>Device information (device model, OS version, language) and approximate region (country/city, estimated from
+    your IP address; the IP address itself is not stored)</td><td>Compatibility and regional statistics</td></tr>
+</table>
+<p>Analytics does <strong>not</strong> collect your advertising ID (turned off in the app), your name, email, player
+ID, nickname, or Google account, and the data is not used for advertising or ad personalization. Analytics data is
+kept by Google for up to 14 months and then deleted automatically. Development builds do not send analytics.</p>
 
 <h2>6. Ads and How to Opt Out of Personalized Ads</h2>
 <p>The Game shows only <strong>rewarded ads</strong>: ads shown only when you choose to watch one, in exchange
@@ -152,12 +170,13 @@ needed for that purpose (and in any case within one year).</p>
   <tr><td>Google AdMob (including UMP)</td><td>Google LLC</td><td>Ad delivery, ad consent, and monetization</td></tr>
   <tr><td>Google Play Billing</td><td>Google LLC</td><td>Processing in-app purchases</td></tr>
   <tr><td>Google Play Games Services</td><td>Google LLC</td><td>Optional sign-in, rankings, cloud save</td></tr>
+  <tr><td>Google Analytics for Firebase</td><td>Google LLC</td><td>Aggregate usage analytics</td></tr>
 </table>
 <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
 for how Google processes this information.</p>
 
 <h2>11. International Data Transfer</h2>
-<p>Information processed by Google (AdMob, Google Play, Google Play Games) may be transferred to and processed
+<p>Information processed by Google (AdMob, Google Play, Google Play Games, Firebase) may be transferred to and processed
 in countries outside your own (including the United States).</p>
 
 <h2>12. Retention and Deletion</h2>
@@ -166,6 +185,7 @@ in countries outside your own (including the United States).</p>
   <li>Cloud save, rankings, and Play Games player ID: kept by Google Play Games until you delete them from the
     Google Play Games settings.</li>
   <li>Support emails: deleted when no longer needed (within one year).</li>
+  <li>Analytics data (Firebase): deleted automatically after up to 14 months.</li>
   <li>Data collected by Google for ads: follows Google's own policies and settings.</li>
 </ul>
 
@@ -175,6 +195,8 @@ in countries outside your own (including the United States).</p>
   <li>Delete data on your device: uninstall the app or clear its app data.</li>
   <li>Delete cloud save and ranking data: Google Play Games settings (delete Play Games account and data).</li>
   <li>Change your nickname: in-game Settings → Nickname.</li>
+  <li>Analytics: it is not linked to your name, player ID, or account, so we cannot pick out one person's data. Reinstalling
+    the app gives a new app instance ID, and old data is deleted automatically after the retention period.</li>
   <li>Reset or delete your advertising ID: Device Settings → Google → Ads.</li>
   <li>Change your ad consent choice (EEA/UK): in-game Settings → Privacy Options.</li>
   <li>Other requests to access, correct, delete, or object to processing: contact us at the email below.</li>
@@ -215,7 +237,7 @@ page will be updated, and significant changes will be announced in the app (for 
 <p>OnePixel(이하 "운영자")은 모바일 게임 <strong>꼬마 광부 키우기 (Little Miner Story)</strong>(이하
 "본 게임")를 제공하면서 이용자의 개인정보를 소중히 다룹니다. 본 게임은 자체 회원가입이 없고 운영자가 자체
 서버를 두지 않으며, 이용자 데이터를 운영자의 서버에 보관하지 않습니다. Google Play 게임즈 로그인은
-선택입니다. 이 문서는 본 게임에서 실제로 처리되는 정보와 그 방식을 설명합니다.</p>
+선택입니다. 게임이 어떻게 이용되는지 전체 통계로 보기 위해 Google 애널리틱스(Firebase)를 씁니다(5-3항). 이 문서는 본 게임에서 실제로 처리되는 정보와 그 방식을 설명합니다.</p>
 
 <h2>1. 수집하지 않는 정보</h2>
 <p>운영자는 이름, 이메일, 전화번호, 정확한 위치정보 등 이용자를 직접 식별할 수 있는 정보를 직접 수집하지
@@ -270,6 +292,20 @@ Play 게임즈로 전송됩니다. 실명 등 개인정보를 닉네임으로 �
 <p><strong>5-2. 결제 (Google Play 결제)</strong></p>
 <p>인앱 상품 결제는 Google Play에서 처리됩니다. 결제 수단 정보와 구매 내역은 Google이 처리하며, 본 게임은
 상품 지급을 위해 주문 번호와 상품만 받습니다.</p>
+<p><strong>5-3. 이용 통계 (Firebase용 Google 애널리틱스)</strong></p>
+<p>이용자가 어디서 막히는지 찾고 게임 밸런스를 맞추기 위해, 출시된 앱은 이용 통계를 Firebase용 Google 애널리틱스로
+보냅니다. 운영자는 이를 합계와 그래프(예: "500m에 도달한 이용자 수")로만 봅니다.</p>
+<table>
+  <tr><th>수집 항목</th><th>목적</th></tr>
+  <tr><td>앱 인스턴스 ID (Firebase가 설치마다 무작위로 만드는 번호, 다시 설치하면 바뀜)</td><td>이용자·접속 수, 재방문율 집계</td></tr>
+  <tr><td>게임 기록: 도달 깊이(10m마다), 보스 결과, 강화, 광산 이전, 도구 뽑기, 던전 결과, 랭킹 기록 확인, 방치 보상 받기,
+    보상형 광고 버튼 사용</td><td>막히는 곳 찾기, 밸런스 조정</td></tr>
+  <tr><td>자동 수집: 첫 실행, 접속과 플레이 시간, 앱 업데이트, 인앱 구매(상품과 가격), 앱 버전</td><td>재방문율 확인, 서비스 개선</td></tr>
+  <tr><td>기기 정보(기기 모델, OS 버전, 언어)와 대략적인 지역(IP 주소로 추정한 국가·도시, IP 주소 자체는 저장하지 않음)</td><td>호환성 확인, 지역별 통계</td></tr>
+</table>
+<p>이용 통계는 광고 식별자(앱에서 수집을 끔), 이름, 이메일, 내 번호, 닉네임, Google 계정을 <strong>수집하지 않으며</strong>,
+광고나 맞춤형 광고에 쓰이지 않습니다. 이용 통계는 Google이 최대 14개월 보관한 뒤 자동으로 삭제됩니다. 개발용 빌드는
+이용 통계를 보내지 않습니다.</p>
 
 <h2>6. 광고 및 맞춤 광고 거부 방법</h2>
 <p>본 게임에는 이용자가 원할 때만 직접 골라 보는 <strong>보상형 광고</strong>만 있으며, 배너 광고와 전면
@@ -311,12 +347,13 @@ Play 게임즈로 전송됩니다. 실명 등 개인정보를 닉네임으로 �
   <tr><td>Google AdMob (UMP 포함)</td><td>Google LLC</td><td>광고 노출, 광고 동의, 수익화</td></tr>
   <tr><td>Google Play 결제</td><td>Google LLC</td><td>인앱 상품 구매 처리</td></tr>
   <tr><td>Google Play 게임즈 서비스</td><td>Google LLC</td><td>선택 로그인, 랭킹, 클라우드 저장</td></tr>
+  <tr><td>Firebase용 Google 애널리틱스</td><td>Google LLC</td><td>전체 이용 통계</td></tr>
 </table>
 <p>Google의 개인정보 처리 방식은
 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고하시기 바랍니다.</p>
 
 <h2>11. 국외 이전</h2>
-<p>Google(AdMob, Google Play, Google Play 게임즈)이 처리하는 정보는 대한민국 외의 국가(미국 등)로 이전되어
+<p>Google(AdMob, Google Play, Google Play 게임즈, Firebase)이 처리하는 정보는 대한민국 외의 국가(미국 등)로 이전되어
 처리될 수 있습니다.</p>
 
 <h2>12. 보관 및 삭제</h2>
@@ -324,6 +361,7 @@ Play 게임즈로 전송됩니다. 실명 등 개인정보를 닉네임으로 �
   <li>기기에 저장된 정보: 앱 삭제 또는 앱 데이터 초기화 시 삭제됩니다.</li>
   <li>클라우드 저장, 랭킹, Play 게임즈 플레이어 번호: Google Play 게임즈 설정에서 삭제할 때까지 Google이 보관합니다.</li>
   <li>문의 메일: 더 필요하지 않으면 삭제합니다(1년 안).</li>
+  <li>이용 통계(Firebase): 최대 14개월 뒤 자동으로 삭제됩니다.</li>
   <li>Google이 광고를 위해 수집한 정보: Google의 정책과 설정을 따릅니다.</li>
 </ul>
 
@@ -333,6 +371,8 @@ Play 게임즈로 전송됩니다. 실명 등 개인정보를 닉네임으로 �
   <li>기기에 저장된 데이터 삭제: 앱 삭제 또는 앱 데이터 초기화</li>
   <li>클라우드 저장·랭킹 데이터 삭제: Google Play 게임즈 설정(Play 게임즈 계정 및 데이터 삭제)</li>
   <li>닉네임 변경: 게임 내 설정 → 닉네임</li>
+  <li>이용 통계: 이름·내 번호·계정과 연결되지 않아 한 사람의 데이터를 골라낼 수 없습니다. 앱을 다시 설치하면 앱 인스턴스 ID가
+    새로 바뀌고, 예전 데이터는 보관 기간이 지나면 자동으로 삭제됩니다.</li>
   <li>광고 식별자 재설정/삭제: 기기 설정 → Google → 광고</li>
   <li>광고 동의 선택 변경(EEA·영국): 게임 내 설정 → 개인정보 옵션</li>
   <li>기타 열람·정정·삭제·처리 반대 요청: 아래 이메일로 연락</li>
