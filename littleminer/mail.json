@@ -5,11 +5,15 @@
       "to": "",
       "titleKo": "꼬마광부 출시 기념 선물",
       "title": "Launch Day Gift!",
+      "titleJa": "ちびっこ鉱夫 リリース記念プレゼント",
+      "titleZh": "小小礦工 上市紀念禮物",
       "bodyKo": "꼬마광부를 찾아와 줘서 고마워요! 지구의 중심까지 같이 파 내려가요. 든든한 출발 선물을 보내요!",
       "body": "Thanks for joining Little Miner! Let's dig all the way to the core together. Here's a little boost to get you started!",
+      "bodyJa": "ちびっこ鉱夫に来てくれてありがとう！地球の核まで一緒に掘っていこう。スタートダッシュのプレゼントを送ります！",
+      "bodyZh": "謝謝你來玩小小礦工！一起挖到地心吧。送你一份起步禮物！",
       "until": "2027-01-10",
-      "gems": 1000,
-      "tickets": 30
+      "gems": 10000,
+      "tickets": 300
     }
   ]
 }
