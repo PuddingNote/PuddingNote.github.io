@@ -1,0 +1,15 @@
+{
+  "mails": [
+    {
+      "id": "m-20261206-01-launch",
+      "to": "",
+      "titleKo": "꼬마광부 출시 기념 선물",
+      "title": "Launch Day Gift!",
+      "bodyKo": "꼬마광부를 찾아와 줘서 고마워요! 지구의 중심까지 같이 파 내려가요. 든든한 출발 선물을 보내요!",
+      "body": "Thanks for joining Little Miner! Let's dig all the way to the core together. Here's a little boost to get you started!",
+      "until": "2027-01-10",
+      "gems": 1000,
+      "tickets": 30
+    }
+  ]
+}
