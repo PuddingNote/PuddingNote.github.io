@@ -2,10 +2,11 @@
 <!--
   링크 : 깔끔하고 심플하게 (Links : Clean & Simple) 개인정보처리방침. 원픽셀 깔끔한 고전 게임 패키지 hub/privacy-policy.example-sudoku.html에서 만들었다.
   게임 쪽 근거: D:\onePixel\Links (docs/01-기획.md, Ads.cs, AdPolicy.cs, Purchases.cs, ForceUpdate.cs, SaveData.cs)
-  - 광고: 전면 광고만, 판 완료 → 기록 창을 닫은 직후에만 (첫 완료 제외, 8분 간격). 배너·보상형·앱 오프닝 광고 없음.
+  - 광고: 전면 광고만, 판 완료 → 기록 창을 닫은 직후에만 (첫 완료 제외, 4분 간격, 하루 30번까지). 배너·보상형·앱 오프닝 광고 없음.
+  - 2026-12-09: App Store(iOS) 출시 준비로 Apple(App Store 결제, 광고 추적 허용 창 ATT, IDFA), 시리즈 목록 받기, 리뷰 요청 기록을 더했다.
   - Firebase 없음, 첫 실행 광고 안내 창 없음, 소리·진동 없음.
   - 인앱 상품: 광고 제거 + (나중에) 일부 유료 테마. 지금 게임의 테마는 모두 무료지만, 유료 테마를 추가해도 방침을 다시 고치지 않도록 미리 적어 둠.
-  광고 방식이나 SDK가 바뀌면 이 파일과 Play Console "데이터 보안" 양식을 함께 고치고 시행일을 갱신한다.
+  광고 방식이나 SDK가 바뀌면 이 파일과 Play Console "데이터 보안" 양식, App Store Connect "앱 개인정보 보호"를 함께 고치고 시행일을 갱신한다.
 -->
 <html lang="en">
 <head>
@@ -48,7 +49,7 @@
 <div class="wrap">
 
 <h1>Links : Clean &amp; Simple Privacy Policy</h1>
-<div class="meta">Effective date: October 26, 2026 · Operator: OnePixel</div>
+<div class="meta">Effective date: December 9, 2026 · Operator: OnePixel</div>
 
 <p>OnePixel ("the Operator") respects your privacy while providing the mobile
 game <strong>Links : Clean &amp; Simple</strong> ("the Game"). The Game has no
@@ -75,27 +76,33 @@ uninstall the app or clear its app data.</p>
     timer, and animations) and language settings</li>
   <li>Which in-app products ("Remove Ads", paid themes) have been purchased on this device</li>
   <li>An internal counter used only to pace how often ads are shown (the number of
-    boards finished and the time the last ad was shown - not personally identifiable)</li>
+    boards finished, the time the last ad was shown, and how many ads were shown today - not personally identifiable)</li>
+  <li>Whether the app has already asked you to rate the Game, and when (so it asks at most once)</li>
 </ul>
 
 <h2>3. Information Automatically Collected (Third-Party Services)</h2>
-<p>The Game uses services provided by Google. The following information may
-be automatically collected by Google, not by the Operator.</p>
+<p>The Game uses services provided by Google and, on iPhone, by Apple. The following information may
+be automatically collected by those companies, not by the Operator.</p>
 
 <p><strong>3-1. Ads (Google AdMob)</strong></p>
 <table>
   <tr><th>Data collected</th><th>Purpose</th></tr>
-  <tr><td>Advertising ID</td><td>Ad delivery, ad personalization, performance measurement</td></tr>
+  <tr><td>Advertising ID (Android: Google advertising ID; iPhone: IDFA, only if you allow tracking)</td><td>Ad delivery, ad personalization, performance measurement</td></tr>
   <tr><td>IP address</td><td>Approximate location, fraud prevention</td></tr>
   <tr><td>Device information (OS version, device model, etc.)</td><td>Ad compatibility, performance measurement</td></tr>
 </table>
 <p>If you buy "Remove Ads", the Game no longer starts the ad service, so this
 information is no longer collected through ads.</p>
+<p>On iPhone, the first time the Game starts the ad service, Apple's system window asks whether
+you allow the Game to track you across apps and websites owned by other companies (App Tracking
+Transparency). The IDFA is shared with Google AdMob only if you choose "Allow". If you choose not to
+allow it, ads are still shown, but they are not personalized using the IDFA. You can change this at
+any time in iPhone Settings → Privacy &amp; Security → Tracking.</p>
 
-<p><strong>3-2. Purchases (Google Play Billing)</strong></p>
-<p>When you make an in-app purchase, the transaction is processed by Google Play.
-Google handles your payment details and purchase history. The Operator does
-not receive your payment information.</p>
+<p><strong>3-2. Purchases (Google Play Billing / Apple App Store)</strong></p>
+<p>When you make an in-app purchase, the transaction is processed by Google Play on Android
+and by the Apple App Store on iPhone. Google or Apple handles your payment details and purchase
+history. The Operator does not receive your payment information.</p>
 
 <h2>4. Ads and How to Opt Out of Personalized Ads</h2>
 <p>The Game shows only one kind of ad: an <strong>interstitial ad</strong>
@@ -103,13 +110,14 @@ not receive your payment information.</p>
 close the record window. Ads are never shown while you are solving a board,
 when the app starts, when you start a new game, when you view your records,
 or when you return to the app. No ad is shown after your first finished
-board, and ads are shown at most once every 8 minutes.</p>
+board, ads are shown at most once every 4 minutes, and no more than 30 times a day.</p>
 <p>The Game does not show banner ads, rewarded ads, or app-open ads. If you
 buy "Remove Ads", no ads are shown at all.</p>
 <p>If you do not want personalized ads, you can opt out from your device
 settings.</p>
 <ul>
   <li><strong>Android</strong>: Settings → Google → Ads → "Opt out of Ads Personalization"</li>
+  <li><strong>iPhone</strong>: Settings → Privacy &amp; Security → Tracking → turn off tracking for the Game (or "Allow Apps to Request to Track")</li>
 </ul>
 <p>The Game is distributed worldwide. For users in the <strong>European Economic
 Area (EEA) and the United Kingdom</strong>, Google's UMP (User Messaging
@@ -124,30 +132,33 @@ option is only shown to users in those regions).</p>
   <li><strong>Remove Ads</strong>: removes all ads from the Game</li>
   <li><strong>Themes</strong>: most color themes are free, but some themes may be offered as paid items</li>
 </ul>
-<p>Gameplay features are never sold. Purchases are processed by Google Play.
-The Game stores on your device only which items were purchased, and when the app starts it checks your Google Play
-purchase history to restore purchases automatically if you reinstall the
-app or change devices. Refunds follow Google Play's refund policy.</p>
+<p>Gameplay features are never sold. Purchases are processed by Google Play on Android and by the
+Apple App Store on iPhone. The Game stores on your device only which items were purchased, and when the
+app starts it checks your purchase history with the store to restore purchases automatically if you
+reinstall the app or change devices. On iPhone you can also tap "Restore purchases" in the Shop.
+Refunds follow the refund policy of the store where you bought the item.</p>
 
-<h2>6. Update Check</h2>
-<p>When the app starts, it downloads a small public file from the Operator's
-website to check whether a newer version of the Game is required. This request
-does not include any personal information, and the Operator does not keep
-logs of it.</p>
+<h2>6. Update Check and Series List</h2>
+<p>When the app starts, it downloads small public files from the Operator's
+website to check whether a newer version of the Game is required and to show the list of
+other games in the series (with their icons). These requests do not include any personal
+information, and the Operator does not keep logs of them.</p>
 
 <h2>7. Third-Party Services</h2>
 <table>
   <tr><th>Service</th><th>Provider</th><th>Purpose of sharing</th></tr>
   <tr><td>Google AdMob (including User Messaging Platform)</td><td>Google LLC</td><td>Ad delivery, monetization, and ad consent</td></tr>
-  <tr><td>Google Play Billing</td><td>Google LLC</td><td>Processing in-app purchases</td></tr>
+  <tr><td>Google Play Billing</td><td>Google LLC</td><td>Processing in-app purchases (Android)</td></tr>
+  <tr><td>App Store In-App Purchase</td><td>Apple Inc.</td><td>Processing in-app purchases (iPhone)</td></tr>
 </table>
 <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>
-for how Google processes this information.</p>
+and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>
+for how they process this information.</p>
 
 <h2>8. International Data Transfer</h2>
 <p>The Game may be distributed worldwide, and information processed by
-Google (AdMob, Google Play) may be transferred to and processed in countries
-outside your own (including the United States, where Google's servers are
+Google (AdMob, Google Play) or Apple (App Store) may be transferred to and processed in countries
+outside your own (including the United States, where their servers are
 located).</p>
 
 <h2>9. Retention and Deletion</h2>
@@ -165,8 +176,8 @@ under the GDPR):</p>
 <ul>
   <li>Delete data stored on your device: uninstall the app or clear its app data.
     Note that this also deletes your boards in progress and records; purchases are
-    restored from Google Play.</li>
-  <li>Reset/delete your advertising ID: Device Settings → Google → Ads</li>
+    restored from Google Play or the App Store.</li>
+  <li>Reset/delete your advertising ID: Android Settings → Google → Ads; on iPhone, Settings → Privacy &amp; Security → Tracking</li>
   <li>Change your ad consent choice (EEA/UK): in-game Settings → Ad privacy options</li>
   <li>Other inquiries, or requests to access, correct, delete, or object to the processing of data: contact the email address under "Contact" below</li>
 </ul>
@@ -188,7 +199,7 @@ can review and take appropriate action.</p>
 <p>Because the Operator does not run its own server and does not store or
 manage user personal information separately, the structural risk of a
 server-side data breach is low. The app follows platform-level (Google
-Play) security measures such as code signing.</p>
+Play, Apple App Store) security measures such as code signing.</p>
 
 <h2>14. Breach Notification</h2>
 <p>Since the Operator manages no personal data directly, the likelihood of
@@ -211,7 +222,7 @@ handled, please contact us at the email below.</p>
 <div class="lang-divider">한국어 버전은 아래에 있습니다 / KOREAN VERSION BELOW</div>
 
 <h1>링크 : 깔끔하고 심플하게 (Links : Clean &amp; Simple) 개인정보처리방침</h1>
-<div class="meta">시행일: 2026년 10월 26일 · 운영자: OnePixel</div>
+<div class="meta">시행일: 2026년 12월 9일 · 운영자: OnePixel</div>
 
 <p>OnePixel(이하 "운영자")은 모바일 게임 <strong>링크 : 깔끔하고 심플하게
 (Links : Clean &amp; Simple)</strong>(이하 "본 게임")를 제공하면서 이용자의
@@ -234,38 +245,44 @@ handled, please contact us at the email below.</p>
   <li>선택한 테마와 난이도, 게임 설정(이어진 선 강조, 시간 표시,
     애니메이션 등), 언어 설정</li>
   <li>이 기기에서 구매한 인앱 상품("광고 제거", 유료 테마)</li>
-  <li>광고 노출 빈도 조절용 내부 카운터(끝낸 판 수와 마지막 광고 시각 — 개인을
+  <li>광고 노출 빈도 조절용 내부 카운터(끝낸 판 수, 마지막 광고 시각, 오늘 본 광고 수 — 개인을
     식별할 수 있는 정보 아님)</li>
+  <li>게임 평가를 요청한 적이 있는지와 그 시점(한 번만 요청하기 위해)</li>
 </ul>
 
 <h2>3. 자동으로 수집되는 정보 (제3자 서비스)</h2>
-<p>본 게임은 Google이 제공하는 서비스를 사용합니다. 아래 정보는 운영자가 아니라
-Google이 자동으로 수집할 수 있습니다.</p>
+<p>본 게임은 Google이 제공하는 서비스와, iPhone에서는 Apple이 제공하는 서비스를 사용합니다.
+아래 정보는 운영자가 아니라 해당 회사가 자동으로 수집할 수 있습니다.</p>
 
 <p><strong>3-1. 광고 (Google AdMob)</strong></p>
 <table>
   <tr><th>수집 항목</th><th>목적</th></tr>
-  <tr><td>광고 식별자(Advertising ID)</td><td>광고 노출, 맞춤형 광고 제공, 성과 측정</td></tr>
+  <tr><td>광고 식별자(Android: Google 광고 ID, iPhone: IDFA — 추적을 허용한 경우에만)</td><td>광고 노출, 맞춤형 광고 제공, 성과 측정</td></tr>
   <tr><td>IP 주소</td><td>대략적인 지역 확인, 부정 트래픽 방지</td></tr>
   <tr><td>기기 정보(OS 버전, 기기 모델 등)</td><td>광고 호환성 확인, 성과 측정</td></tr>
 </table>
 <p>"광고 제거"를 구매하면 본 게임은 광고 서비스를 시작하지 않으므로, 광고를 통한
 위 정보 수집도 더 이상 이루어지지 않습니다.</p>
+<p>iPhone에서는 본 게임이 광고 서비스를 처음 시작할 때, 다른 회사의 앱과 웹사이트에 걸쳐 활동을
+추적하도록 허용할지 묻는 Apple 시스템 창(앱 추적 투명성)이 표시됩니다. "허용"을 선택한 경우에만
+IDFA가 Google AdMob에 공유됩니다. 허용하지 않아도 광고는 그대로 나오며, IDFA를 이용한 맞춤형 광고만
+제공되지 않습니다. 이 선택은 언제든지 iPhone 설정 → 개인정보 보호 및 보안 → 추적에서 바꿀 수 있습니다.</p>
 
-<p><strong>3-2. 결제 (Google Play 결제)</strong></p>
-<p>인앱 상품을 구매하면 결제는 Google Play에서 처리됩니다. 결제 수단 정보와
-구매 내역은 Google이 처리하며, 운영자는 이용자의 결제 정보를 받지 않습니다.</p>
+<p><strong>3-2. 결제 (Google Play 결제 / Apple App Store)</strong></p>
+<p>인앱 상품을 구매하면 결제는 Android에서는 Google Play, iPhone에서는 Apple App Store에서 처리됩니다.
+결제 수단 정보와 구매 내역은 Google 또는 Apple이 처리하며, 운영자는 이용자의 결제 정보를 받지 않습니다.</p>
 
 <h2>4. 광고 및 맞춤 광고 거부 방법</h2>
 <p>본 게임의 광고는 <strong>전면 광고</strong>(전체 화면 광고) 한 종류뿐이며,
 판을 끝내고 기록 창을 닫은 직후에 가끔 노출됩니다. 판을 푸는 도중, 앱을 켤 때,
 새 게임을 시작할 때, 기록을 볼 때, 앱으로 돌아올 때에는 광고가 노출되지 않습니다.
-처음 끝낸 판 뒤에는 광고가 나오지 않으며, 광고는 최대 8분에 한 번만 노출됩니다.</p>
+처음 끝낸 판 뒤에는 광고가 나오지 않으며, 광고는 최대 4분에 한 번, 하루 30번까지만 노출됩니다.</p>
 <p>본 게임에는 배너 광고, 보상형 광고, 앱 오프닝 광고가 없습니다. "광고 제거"를
 구매하면 광고가 전혀 노출되지 않습니다.</p>
 <p>맞춤형 광고를 원하지 않으시면 기기 설정에서 거부할 수 있습니다.</p>
 <ul>
   <li><strong>Android</strong>: 설정 → Google → 광고 → "광고 개인 최적화 선택 해제"</li>
+  <li><strong>iPhone</strong>: 설정 → 개인정보 보호 및 보안 → 추적 → 본 게임의 추적 끄기(또는 "앱이 추적을 요청하도록 허용" 끄기)</li>
 </ul>
 <p>본 게임은 전 세계에 배포되며, <strong>유럽경제지역(EEA)·영국 이용자</strong>에게는
 Google의 UMP(User Messaging Platform)를 통해 광고를 위한 데이터 사용에 동의하는지
@@ -279,29 +296,32 @@ Google의 UMP(User Messaging Platform)를 통해 광고를 위한 데이터 사�
   <li><strong>광고 제거</strong>: 게임의 모든 광고를 없앱니다</li>
   <li><strong>테마</strong>: 대부분의 색 테마는 무료이며, 일부 테마는 유료로 판매될 수 있습니다</li>
 </ul>
-<p>게임 기능은 판매하지 않습니다. 결제는 Google Play에서 처리됩니다. 본 게임은 어떤
-상품을 구매했는지만 기기에 저장하며, 앱을 다시 설치하거나
-기기를 바꿨을 때 앱을 켜면 Google Play의 구매 내역을 확인해 구매를 자동으로
-복원합니다. 환불은 Google Play의 환불 정책을 따릅니다.</p>
+<p>게임 기능은 판매하지 않습니다. 결제는 Android에서는 Google Play, iPhone에서는 Apple App Store에서
+처리됩니다. 본 게임은 어떤 상품을 구매했는지만 기기에 저장하며, 앱을 다시 설치하거나
+기기를 바꿨을 때 앱을 켜면 스토어의 구매 내역을 확인해 구매를 자동으로
+복원합니다. iPhone에서는 상점의 "구매 복원"으로도 복원할 수 있습니다. 환불은 구매한 스토어의
+환불 정책을 따릅니다.</p>
 
-<h2>6. 업데이트 확인</h2>
-<p>본 게임은 앱을 켤 때 새 버전이 필요한지 확인하기 위해 운영자 웹사이트의 작은
-공개 파일을 내려받습니다. 이 요청에는 개인정보가 포함되지 않으며, 운영자는 이에
-대한 기록을 보관하지 않습니다.</p>
+<h2>6. 업데이트 확인과 시리즈 목록</h2>
+<p>본 게임은 앱을 켤 때 새 버전이 필요한지 확인하고 같은 시리즈의 다른 게임 목록(아이콘 포함)을
+보여 주기 위해 운영자 웹사이트의 작은 공개 파일을 내려받습니다. 이 요청에는 개인정보가 포함되지
+않으며, 운영자는 이에 대한 기록을 보관하지 않습니다.</p>
 
 <h2>7. 제3자 서비스 목록</h2>
 <table>
   <tr><th>서비스</th><th>제공사</th><th>공유 목적</th></tr>
   <tr><td>Google AdMob (User Messaging Platform 포함)</td><td>Google LLC</td><td>광고 노출, 수익화, 광고 동의</td></tr>
-  <tr><td>Google Play 결제</td><td>Google LLC</td><td>인앱 상품 구매 처리</td></tr>
+  <tr><td>Google Play 결제</td><td>Google LLC</td><td>인앱 상품 구매 처리 (Android)</td></tr>
+  <tr><td>App Store 인앱 구입</td><td>Apple Inc.</td><td>인앱 상품 구매 처리 (iPhone)</td></tr>
 </table>
-<p>Google의 개인정보 처리 방식은
-<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을
+<p>각 회사의 개인정보 처리 방식은
+<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>과
+<a href="https://www.apple.com/kr/legal/privacy/" target="_blank" rel="noopener">Apple 개인정보 처리방침</a>을
 참고하시기 바랍니다.</p>
 
 <h2>8. 국외 이전</h2>
-<p>본 게임은 전 세계에 배포될 수 있으며, Google(AdMob, Google Play)이 처리하는
-정보는 대한민국 외의 국가(미국 등 Google의 서버 소재지)로 이전되어 처리될 수
+<p>본 게임은 전 세계에 배포될 수 있으며, Google(AdMob, Google Play) 또는 Apple(App Store)이 처리하는
+정보는 대한민국 외의 국가(미국 등 각 회사의 서버 소재지)로 이전되어 처리될 수
 있습니다.</p>
 
 <h2>9. 보관 및 삭제</h2>
@@ -316,8 +336,8 @@ Google의 UMP(User Messaging Platform)를 통해 광고를 위한 데이터 사�
 (GDPR이 적용되는 EEA·영국 이용자 포함).</p>
 <ul>
   <li>기기에 저장된 데이터 삭제: 앱 삭제 또는 앱 데이터 초기화. 이 경우 풀고 있는
-    판과 기록도 함께 삭제되며, 구매한 상품은 Google Play에서 복원됩니다.</li>
-  <li>광고 식별자 재설정/삭제: 기기 설정 → Google → 광고</li>
+    판과 기록도 함께 삭제되며, 구매한 상품은 Google Play 또는 App Store에서 복원됩니다.</li>
+  <li>광고 식별자 재설정/삭제: Android 설정 → Google → 광고, iPhone 설정 → 개인정보 보호 및 보안 → 추적</li>
   <li>광고 동의 선택 변경(EEA·영국): 게임 내 설정 → 광고 개인정보 옵션</li>
   <li>기타 문의, 데이터 열람·정정·삭제·처리 반대 요청: 아래 "문의" 항목의 이메일로 연락</li>
 </ul>
@@ -336,7 +356,7 @@ Google의 UMP(User Messaging Platform)를 통해 광고를 위한 데이터 사�
 <h2>13. 안전조치</h2>
 <p>운영자는 자체 서버를 두지 않아 이용자의 개인정보를 별도로 저장·관리하지
 않으므로, 서버 유출 위험이 구조적으로 낮습니다. 앱 자체의 코드 서명 등
-플랫폼(Google Play) 차원의 보안 조치를 따릅니다.</p>
+플랫폼(Google Play, Apple App Store) 차원의 보안 조치를 따릅니다.</p>
 
 <h2>14. 유출 통지</h2>
 <p>운영자가 관리하는 개인정보가 없어 유출 가능성은 낮으나, 만약 제3자
