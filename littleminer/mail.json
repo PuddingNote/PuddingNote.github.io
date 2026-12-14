@@ -254,6 +254,22 @@
       "tickets": 300
     },
     {
+      "id": "m-20261214-01-rankfix",
+      "to": "",
+      "titleKo": "랭킹 던전 보상 오류 보상",
+      "title": "Ranking Dungeon Reward Fix",
+      "titleJa": "ランキングダンジョン報酬の不具合のおわび",
+      "titleZh": "排行地城獎勵錯誤補償",
+      "bodyKo": "지난주 랭킹 던전 보상 관련해서 오류가 있었던 문제가 확인되어, 추가적인 보상을 지급해드립니다. 게임 플레이해주셔서 감사하고 죄송합니다.",
+      "body": "We found an error with last week's Ranking Dungeon rewards, so here's an extra reward for you. Thank you for playing, and we're sorry for the trouble!",
+      "bodyJa": "先週のランキングダンジョン報酬に不具合があったことが確認されたため、追加の報酬をお届けします。遊んでくれてありがとう、そしてごめんなさい。",
+      "bodyZh": "經確認，上週的排行地城獎勵發生了錯誤，現在補發額外獎勵給你。感謝你的遊玩，也真的很抱歉。",
+      "from": "2026-12-14",
+      "until": "2027-01-10",
+      "gems": 50000,
+      "tickets": 500
+    },
+    {
       "id": "m-20261225-01-xmas",
       "to": "",
       "titleKo": "메리 크리스마스!",
