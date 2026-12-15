@@ -1,6 +1,8 @@
 {
   "minVersion": "0.0.12",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.onepixel.queens",
+  "minVersionIos": "",
+  "storeUrlIos": "https://apps.apple.com/app/id6847571582",
   "message": "A new version is out.\nPlease update to keep playing.",
   "messageKo": "새 버전이 나왔어요.\n업데이트한 뒤에 이어서 즐겨 주세요."
 }
